@@ -2,7 +2,7 @@
 
 > **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[PriceToken（www.pricetoken.cc）](https://www.pricetoken.cc/)** 的公开采集数据：覆盖 **1471+ 家活跃卡网（96,078 条报价）**、**12 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **18 家 API 中转站（443 个模型）** 每百万 Token 人民币单价。
 
-- **最新同步时间**：2026-12-26 05:19（北京时间，GitHub Actions 每日自动更新）
+- **最新同步时间**：2026-12-26 05:20（北京时间，GitHub Actions 每日自动更新）
 - **实时交互完整版（10 分钟刷新 + 质保/库存筛选）**：[https://www.pricetoken.cc](https://www.pricetoken.cc/)
 - **在线静态多页版（GitHub Pages）**：[https://mufengdada.github.io/ai-pricetoken/](https://mufengdada.github.io/ai-pricetoken/)
 - **独立中立声明**：PriceToken 不卖货、不收款、不抽成，不为任何第三方渠道背书；所有价格均为公开快照，下单前请以商户或官方结算页为准。
