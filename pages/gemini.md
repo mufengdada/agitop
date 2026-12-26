@@ -1,6 +1,6 @@
 # Google Gemini 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 21:08（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/gemini](https://www.agitop.cc/brands/gemini) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 21:20（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/gemini](https://www.agitop.cc/brands/gemini) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -15,7 +15,7 @@
 | **Gemini Free 反重力** | **实时底价** | 2037 条 | 424 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-free) |
 | **Gemini 学生认证** | **¥40.00** | 326 条 | 144 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-student) |
 | **Gemini Plus** | **¥21.99** | 327 条 | 160 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-plus) |
-| **Gemini Pro 成品号** | **¥25.90** | 2993 条 | 477 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-account) |
+| **Gemini Pro 成品号** | **¥25.90** | 2994 条 | 477 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-account) |
 | **Gemini Pro 代充** | **¥39.00** | 2664 条 | 542 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
 | **Gemini Ultra 成品号** | **¥105.00** | 869 条 | 186 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-account) |
 | **Gemini Ultra 代充** | **¥368.78** | 3235 条 | 468 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
