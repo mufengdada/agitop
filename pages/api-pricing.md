@@ -1,6 +1,6 @@
 # AI API 中转站比价排行榜：Claude / GPT / Gemini / DeepSeek / Grok 单价榜（每日更新）
 
-> 最新同步：2026-12-26 21:07（北京时间） · 实时交互总榜：[https://www.agitop.cc/api-pricing](https://www.agitop.cc/api-pricing) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 21:08（北京时间） · 实时交互总榜：[https://www.agitop.cc/api-pricing](https://www.agitop.cc/api-pricing) · 返回 [总榜首页](../README.md)
 
 横向对比主流国内直连 AI API 中转站每百万 Token 人民币输入、输出与 Prompt Cache 缓存单价，适配 Claude Code、Cursor、Codex 与 Cline：
 
