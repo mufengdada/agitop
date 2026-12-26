@@ -1,6 +1,6 @@
 # Grok (xAI) 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 20:30（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/grok](https://www.agitop.cc/brands/grok) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 20:31（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/grok](https://www.agitop.cc/brands/grok) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 

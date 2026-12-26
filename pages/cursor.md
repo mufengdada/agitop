@@ -1,6 +1,6 @@
 # Cursor AI IDE 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 20:30（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/cursor](https://www.agitop.cc/brands/cursor) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 20:31（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/cursor](https://www.agitop.cc/brands/cursor) · 返回 [总榜首页](../README.md)
 
 ## Cursor AI IDE 全系卡网标准规格比价（共 3 个规格）
 
