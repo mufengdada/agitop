@@ -1,12 +1,12 @@
 # Cursor AI IDE 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 05:20（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/cursor](https://www.pricetoken.cc/brands/cursor) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 09:33（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/cursor](https://www.pricetoken.cc/brands/cursor) · 返回 [总榜首页](../README.md)
 
 ## Cursor AI IDE 全系卡网标准规格比价（共 2 个规格）
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Cursor Pro / Plus** | **实时底价** | 675 条 | 198 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/cursor-pro) |
+| **Cursor Pro / Plus** | **实时底价** | 674 条 | 197 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/cursor-pro) |
 | **Cursor Ultra / 额度包** | **¥330.00** | 110 条 | 84 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/cursor-ultra) |
 
 ## Claude API 中转站参考单价（每百万 Token 人民币）

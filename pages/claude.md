@@ -1,6 +1,6 @@
 # Claude (Anthropic) 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 05:20（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/claude](https://www.pricetoken.cc/brands/claude) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 09:33（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/claude](https://www.pricetoken.cc/brands/claude) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -12,11 +12,11 @@
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Claude 普通号 / 白号** | **¥1.00** | 1580 条 | 327 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-normal) |
-| **Claude Pro 成品号** | **¥155.00** | 1781 条 | 339 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-pro-account) |
+| **Claude 普通号 / 白号** | **¥1.00** | 1581 条 | 327 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-normal) |
+| **Claude Pro 成品号** | **¥155.00** | 1776 条 | 339 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-pro-account) |
 | **Claude Pro 代充** | **¥44.80** | 888 条 | 317 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-pro-recharge) |
-| **Claude Max 5x / 20x** | **¥187.00** | 2645 条 | 401 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-max) |
-| **Claude KYC / 门户认证** | **¥3.00** | 1465 条 | 256 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-kyc) |
+| **Claude Max 5x / 20x** | **¥187.00** | 2647 条 | 401 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-max) |
+| **Claude KYC / 门户认证** | **¥3.00** | 1461 条 | 256 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-kyc) |
 | **Claude 接码** | **实时底价** | 445 条 | 158 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/claude-sms) |
 
 ## Claude API 中转站参考单价（每百万 Token 人民币）

@@ -1,6 +1,6 @@
 # Google Gemini 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 05:20（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/gemini](https://www.pricetoken.cc/brands/gemini) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 09:33（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/gemini](https://www.pricetoken.cc/brands/gemini) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -12,14 +12,14 @@
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Gemini Free 反重力** | **实时底价** | 2048 条 | 425 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-free) |
-| **Gemini 学生认证** | **¥40.00** | 317 条 | 135 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-student) |
-| **Gemini Plus** | **¥21.99** | 324 条 | 163 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-plus) |
-| **Gemini Pro 成品号** | **¥26.75** | 2978 条 | 480 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-pro-account) |
-| **Gemini Pro 代充** | **¥39.00** | 2654 条 | 541 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-pro-recharge) |
+| **Gemini Free 反重力** | **实时底价** | 2041 条 | 424 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-free) |
+| **Gemini 学生认证** | **¥40.00** | 315 条 | 135 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-student) |
+| **Gemini Plus** | **¥21.99** | 321 条 | 161 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-plus) |
+| **Gemini Pro 成品号** | **¥29.90** | 2969 条 | 480 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-pro-account) |
+| **Gemini Pro 代充** | **¥39.00** | 2651 条 | 541 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-pro-recharge) |
 | **Gemini Ultra 成品号** | **¥105.00** | 871 条 | 186 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-ultra-account) |
-| **Gemini Ultra 代充** | **¥358.00** | 3236 条 | 461 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-ultra-recharge) |
-| **Gemini 家庭组 / 车位** | **¥15.00** | 296 条 | 131 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-family) |
+| **Gemini Ultra 代充** | **¥358.00** | 3234 条 | 461 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-ultra-recharge) |
+| **Gemini 家庭组 / 车位** | **¥15.00** | 297 条 | 131 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/gemini-family) |
 
 ## Gemini API 中转站参考单价（每百万 Token 人民币）
 

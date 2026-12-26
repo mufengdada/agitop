@@ -1,6 +1,6 @@
 # App Store 49 国 AI 官方订阅低价排行榜（每日自动更新）
 
-> 最新同步：2026-12-26 05:20（北京时间） · 实时交互版：[https://www.pricetoken.cc/regional-prices](https://www.pricetoken.cc/regional-prices) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 09:33（北京时间） · 实时交互版：[https://www.pricetoken.cc/regional-prices](https://www.pricetoken.cc/regional-prices) · 返回 [总榜首页](../README.md)
 
 汇总 ChatGPT Plus、Claude Pro、Google Gemini、SuperGrok、Perplexity、Suno 等主流 AI 应用在全球 49 个 Apple App Store 国家/地区的官方内购折算最低价：
 

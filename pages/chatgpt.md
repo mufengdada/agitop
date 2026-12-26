@@ -1,6 +1,6 @@
 # ChatGPT (OpenAI) 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-26 05:20（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/chatgpt](https://www.pricetoken.cc/brands/chatgpt) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-26 09:33（北京时间） · 实时 10 分钟刷新版：[https://www.pricetoken.cc/brands/chatgpt](https://www.pricetoken.cc/brands/chatgpt) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -12,21 +12,21 @@
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **ChatGPT 普通号** | **实时底价** | 1140 条 | 333 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-normal) |
-| **ChatGPT Go** | **¥4.20** | 1688 条 | 410 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-go) |
+| **ChatGPT 普通号** | **实时底价** | 1141 条 | 333 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-normal) |
+| **ChatGPT Go** | **¥4.20** | 1686 条 | 411 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-go) |
 | **ChatGPT Plus 半价资格号** | **实时底价** | 1286 条 | 253 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-plus-half-account) |
-| **ChatGPT Plus 半价充值** | **¥55.00** | 595 条 | 227 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-plus-half-recharge) |
-| **ChatGPT Plus 成品号** | **¥12.98** | 11010 条 | 860 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-plus-account) |
+| **ChatGPT Plus 半价充值** | **¥55.00** | 596 条 | 227 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-plus-half-recharge) |
+| **ChatGPT Plus 成品号** | **¥12.98** | 11039 条 | 860 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-plus-account) |
 | **ChatGPT Plus 代充** | **¥6.80** | 8164 条 | 991 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-plus-recharge) |
-| **ChatGPT Pro 100 (5x/10x) 成品号** | **¥130.00** | 577 条 | 171 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-100-account) |
-| **ChatGPT Pro 100 (5x/10x) 代充** | **¥118.72** | 6674 条 | 869 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-100-recharge) |
-| **ChatGPT Pro 200 (20x) 成品号** | **¥150.00** | 1106 条 | 221 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-account) |
-| **ChatGPT Pro 200 (20x) 代充** | **¥368.00** | 7322 条 | 814 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-recharge) |
-| **ChatGPT Team / Business** | **¥2.75** | 3363 条 | 433 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-team) |
-| **ChatGPT 镜像站 / 共享拼车** | **¥2.50** | 636 条 | 173 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-mirror) |
-| **ChatGPT / Codex 接码** | **实时底价** | 4098 条 | 686 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-sms) |
-| **ChatGPT Codex Free 成品号** | **实时底价** | 796 条 | 249 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-codex-free) |
-| **ChatGPT Codex / API 额度** | **实时底价** | 5094 条 | 527 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-codex) |
+| **ChatGPT Pro 100 (5x/10x) 成品号** | **¥130.00** | 578 条 | 171 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-100-account) |
+| **ChatGPT Pro 100 (5x/10x) 代充** | **¥118.72** | 6687 条 | 870 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-100-recharge) |
+| **ChatGPT Pro 200 (20x) 成品号** | **¥150.00** | 1107 条 | 220 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-account) |
+| **ChatGPT Pro 200 (20x) 代充** | **¥368.00** | 7312 条 | 815 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-pro-recharge) |
+| **ChatGPT Team / Business** | **¥2.75** | 3364 条 | 433 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-team) |
+| **ChatGPT 镜像站 / 共享拼车** | **¥2.50** | 635 条 | 173 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-mirror) |
+| **ChatGPT / Codex 接码** | **实时底价** | 4100 条 | 687 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-sms) |
+| **ChatGPT Codex Free 成品号** | **实时底价** | 797 条 | 249 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-codex-free) |
+| **ChatGPT Codex / API 额度** | **实时底价** | 5093 条 | 529 家 | [查实时库存与质保 →](https://www.pricetoken.cc/cards/chatgpt-codex) |
 
 ## GPT / Codex API 中转站参考单价（每百万 Token 人民币）
 
