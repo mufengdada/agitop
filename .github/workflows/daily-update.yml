@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Sync latest AI pricing tables from PriceToken
+      - name: Sync latest AI pricing tables from AGITop
         run: node scripts/sync.mjs
 
       - name: Commit updated Markdown tables if changed

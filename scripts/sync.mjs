@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Zero-dependency daily sync script for https://github.com/mufengdada/ai-pricetoken
- * Fetches live structured pricing snapshots from https://www.pricetoken.cc/llms.txt
+ * Fetches live structured pricing snapshots from https://www.agitop.cc/llms.txt
  * and generates:
  *   1) README.md (main GitHub SEO & GEO entry page)
  *   2) pages/*.md (per-brand & per-topic Markdown pages browsable on GitHub)
@@ -13,7 +13,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SITE_ORIGIN = "https://www.pricetoken.cc";
+const SITE_ORIGIN = "https://www.agitop.cc";
 const REPO_URL = "https://github.com/mufengdada/ai-pricetoken";
 const PAGES_ORIGIN = "https://mufengdada.github.io/ai-pricetoken";
 const SOURCE_URL = `${SITE_ORIGIN}/llms.txt`;
@@ -171,12 +171,12 @@ function buildMainReadme(data, now) {
   const lines = [
     "# AI 订阅省钱比价：ChatGPT / Claude / Gemini / Cursor 49 国官方低价区、卡网底价与 API 中转站价格榜（每日自动更新）",
     "",
-    `> **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[PriceToken（www.pricetoken.cc）](${SITE_ORIGIN}/)** 的公开采集数据：覆盖 **${stats.shopsActive}+ 家活跃卡网（${stats.totalOffers.toLocaleString("en-US")} 条报价）**、**${stats.appleApps} 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **${stats.apiSites} 家 API 中转站（${stats.apiModels} 个模型）** 每百万 Token 人民币单价。`,
+    `> **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[AGITop（www.agitop.cc）](${SITE_ORIGIN}/)** 的公开采集数据：覆盖 **${stats.shopsActive}+ 家活跃卡网（${stats.totalOffers.toLocaleString("en-US")} 条报价）**、**${stats.appleApps} 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **${stats.apiSites} 家 API 中转站（${stats.apiModels} 个模型）** 每百万 Token 人民币单价。`,
     "",
     `- **最新同步时间**：${now.full}（北京时间，GitHub Actions 每日自动更新）`,
-    `- **实时交互完整版（10 分钟刷新 + 质保/库存筛选）**：[https://www.pricetoken.cc](${SITE_ORIGIN}/)`,
+    `- **实时交互完整版（10 分钟刷新 + 质保/库存筛选）**：[https://www.agitop.cc](${SITE_ORIGIN}/)`,
     `- **在线静态多页版（GitHub Pages）**：[${PAGES_ORIGIN}/](${PAGES_ORIGIN}/)`,
-    `- **独立中立声明**：PriceToken 不卖货、不收款、不抽成，不为任何第三方渠道背书；所有价格均为公开快照，下单前请以商户或官方结算页为准。`,
+    `- **独立中立声明**：AGITop 不卖货、不收款、不抽成，不为任何第三方渠道背书；所有价格均为公开快照，下单前请以商户或官方结算页为准。`,
     "",
     "---",
     "",
@@ -224,7 +224,7 @@ function buildMainReadme(data, now) {
     "",
     `## 二、全网 ${stats.shopsActive}+ 发卡网 AI 订阅热门规格实时底价（成品号 / 代充 / 家庭组）`,
     "",
-    `直采主流发卡平台与独立卡网实时报价，已标注市场规格与在售渠道数。点击规格名可进入 [PriceToken 卡网比价](${SITE_ORIGIN}/cards) 按 **质保级别、时长（日/周/月/年）与现货库存** 精细筛选：`,
+    `直采主流发卡平台与独立卡网实时报价，已标注市场规格与在售渠道数。点击规格名可进入 [AGITop 卡网比价](${SITE_ORIGIN}/cards) 按 **质保级别、时长（日/周/月/年）与现货库存** 精细筛选：`,
     "",
     "| 热门商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时比价明细 |",
     "| --- | --- | --- | --- | --- |",
@@ -236,7 +236,7 @@ function buildMainReadme(data, now) {
 
   lines.push(
     "",
-    `> 查看全部 **${cardItems.length} 个标准规格**（含接码、邮箱、Apple ID、各品牌细分档位）：[前往 PriceToken 全网商品比价](${SITE_ORIGIN}/cards) · 各品牌详细拆分见 [ChatGPT](pages/chatgpt.md) / [Claude](pages/claude.md) / [Gemini](pages/gemini.md) / [Cursor](pages/cursor.md) / [Grok](pages/grok.md) / [Kiro](pages/kiro.md)。`,
+    `> 查看全部 **${cardItems.length} 个标准规格**（含接码、邮箱、Apple ID、各品牌细分档位）：[前往 AGITop 全网商品比价](${SITE_ORIGIN}/cards) · 各品牌详细拆分见 [ChatGPT](pages/chatgpt.md) / [Claude](pages/claude.md) / [Gemini](pages/gemini.md) / [Cursor](pages/cursor.md) / [Grok](pages/grok.md) / [Kiro](pages/kiro.md)。`,
     "",
     "---",
     "",
@@ -271,17 +271,17 @@ function buildMainReadme(data, now) {
     "## 五、高频常见问题速答（FAQ）",
     "",
     "### 1. ChatGPT Plus、Claude Pro、Gemini 怎么买最划算？",
-    "看重账号长期自持与历史对话不丢失，优先选 **App Store 官方低价区**（如 ChatGPT Plus 菲律宾区、Claude Pro 巴基斯坦/印尼区、Google AI Pro 巴西区，或最稳妥的美/日区官渠礼品卡）；没有外区支付工具、希望人民币直接买成品号/原号代充/家庭组车位，直接在 [PriceToken 卡网比价](https://www.pricetoken.cc/cards) 对照「带质保最低价」与市场中位价即可。",
+    "看重账号长期自持与历史对话不丢失，优先选 **App Store 官方低价区**（如 ChatGPT Plus 菲律宾区、Claude Pro 巴基斯坦/印尼区、Google AI Pro 巴西区，或最稳妥的美/日区官渠礼品卡）；没有外区支付工具、希望人民币直接买成品号/原号代充/家庭组车位，直接在 [AGITop 卡网比价](https://www.agitop.cc/cards) 对照「带质保最低价」与市场中位价即可。",
     "",
     "### 2. 在发卡网买 AI 成品号/代充如何识破引流假低价？",
-    "下单前一定核对 4 项：**交付形态**（独享成品号 vs 原号代充 vs 家庭组拼车）、**实际有效时长**（日抛/周卡/月卡/年卡）、**质保口径**（订阅期包补 vs 仅保首登）以及 **是否多件起购**。如遇货不对板，务必在发卡平台 24 小时担保期内查单发起投诉退款（详见 [24 小时查单退款攻略](https://www.pricetoken.cc/guides/card-shopping-and-refund)）。",
+    "下单前一定核对 4 项：**交付形态**（独享成品号 vs 原号代充 vs 家庭组拼车）、**实际有效时长**（日抛/周卡/月卡/年卡）、**质保口径**（订阅期包补 vs 仅保首登）以及 **是否多件起购**。如遇货不对板，务必在发卡平台 24 小时担保期内查单发起投诉退款（详见 [24 小时查单退款攻略](https://www.agitop.cc/guides/card-shopping-and-refund)）。",
     "",
     "### 3. Claude Code、Cursor、Codex 挑 API 中转站怎么避坑？",
     "编程场景上下文极长、高频命中缓存，不要只看表面「0.5x 低倍率」，必须看 **换算后的每百万 Token 人民币输入/输出 + Prompt Cache 缓存读取单价**，并坚持「首次 ¥10–¥30 小额实测 + 一主一备两家切换」。",
     "",
     "---",
     "",
-    `> 本仓库数据由 GitHub Actions 每日自动同步自 [PriceToken（www.pricetoken.cc）](${SITE_ORIGIN}/) 公开接口 [llms.txt](${SOURCE_URL})。如果对你有帮助，欢迎右上角点个 **Star ⭐** 收藏，随时回查最新底价！`,
+    `> 本仓库数据由 GitHub Actions 每日自动同步自 [AGITop（www.agitop.cc）](${SITE_ORIGIN}/) 公开接口 [llms.txt](${SOURCE_URL})。如果对你有帮助，欢迎右上角点个 **Star ⭐** 收藏，随时回查最新底价！`,
     "",
   );
 
@@ -342,7 +342,7 @@ function buildBrandSubpageMd(slug, brandHub, brandGroup, appleRow, apiRow, guide
     "",
     ...guides.slice(0, 4).map((g) => `- [${g.label}](${g.url})：${g.desc}`),
     "",
-    `> 数据来源：[PriceToken（www.pricetoken.cc）](${SITE_ORIGIN}/) · 返回 [AI 订阅省钱比价总榜](../README.md)`,
+    `> 数据来源：[AGITop（www.agitop.cc）](${SITE_ORIGIN}/) · 返回 [AI 订阅省钱比价总榜](../README.md)`,
     "",
   );
   return lines.join("\n");
@@ -372,7 +372,7 @@ function buildAppStoreSubpageMd(appleTable, now) {
     "3. **登录个人 AI 账号内购**：订阅权益绑定到你的 ChatGPT / Claude / Gemini 账号，网页版与桌面客户端通用。",
     "4. **按需关闭自动续费**：如只想体验一个月，开通后立即到系统「Apple 账户 → 订阅」取消自动续费即可。",
     "",
-    `> 完整 49 国汇率折算与筛选：[https://www.pricetoken.cc/regional-prices](${SITE_ORIGIN}/regional-prices)`,
+    `> 完整 49 国汇率折算与筛选：[https://www.agitop.cc/regional-prices](${SITE_ORIGIN}/regional-prices)`,
     "",
   );
   return lines.join("\n");
@@ -402,7 +402,7 @@ function buildApiSubpageMd(apiTable, now) {
     "3. **先小额 ¥10–¥30 实测高峰期延迟与防降智**：拒绝一次性囤大额余额。",
     "4. **主力开发备一主一备两个中转站**：避免单一上游波动或限流打断工作流。",
     "",
-    `> 完整多视图筛选与分组倍率换算：[https://www.pricetoken.cc/api-pricing](${SITE_ORIGIN}/api-pricing) · [小白看懂 API 中转站指南](${SITE_ORIGIN}/guides/api-relay-guide)`,
+    `> 完整多视图筛选与分组倍率换算：[https://www.agitop.cc/api-pricing](${SITE_ORIGIN}/api-pricing) · [小白看懂 API 中转站指南](${SITE_ORIGIN}/guides/api-relay-guide)`,
     "",
   );
   return lines.join("\n");
@@ -443,7 +443,7 @@ function renderHtmlPage({
   <meta property="og:title" content="${escapeHtml(title)}" />
   <meta property="og:description" content="${escapeHtml(description)}" />
   <meta property="og:url" content="${escapeHtml(canonicalUrl)}" />
-  <meta property="og:site_name" content="PriceToken 每日开源比价榜" />
+  <meta property="og:site_name" content="AGITop 每日开源比价榜" />
   <meta name="twitter:card" content="summary" />
   <style>
     :root{--bg:#0b1120;--card:#111a2e;--card2:#1e293b;--border:rgba(148,163,184,.2);--text:#f1f5f9;--muted:#cbd5e1;--weak:#94a3b8;--green:#34d399;--orange:#fb923c;--blue:#38bdf8}
@@ -499,7 +499,7 @@ function renderHtmlPage({
   </main>
   <footer>
     <div class="wrap">
-      数据同步于 ${escapeHtml(now.full)}（北京时间） · 官方实时交互站：<a href="${SITE_ORIGIN}/" rel="noopener">www.pricetoken.cc</a> · GitHub 仓库：<a href="${REPO_URL}" rel="noopener">mufengdada/ai-pricetoken</a> · 独立中立，不卖货不抽成。
+      数据同步于 ${escapeHtml(now.full)}（北京时间） · 官方实时交互站：<a href="${SITE_ORIGIN}/" rel="noopener">www.agitop.cc</a> · GitHub 仓库：<a href="${REPO_URL}" rel="noopener">mufengdada/ai-pricetoken</a> · 独立中立，不卖货不抽成。
     </div>
   </footer>
 </body>
@@ -534,7 +534,7 @@ function buildHtmlTable(headers, rows, linkColIdx) {
 async function main() {
   console.log(`[sync] Fetching ${SOURCE_URL} ...`);
   const res = await fetch(SOURCE_URL, {
-    headers: { "User-Agent": "PriceToken-GitHub-Sync/1.0 (+https://github.com/mufengdada/ai-pricetoken)" },
+    headers: { "User-Agent": "AGITop-GitHub-Sync/1.0 (+https://github.com/mufengdada/ai-pricetoken)" },
     signal: AbortSignal.timeout(15_000),
   });
   if (!res.ok) {
@@ -619,7 +619,7 @@ async function main() {
   writeHtml(
     "/",
     renderHtmlPage({
-      title: "AI 订阅省钱比价榜：ChatGPT/Claude/Gemini 49国官价与卡网底价 - PriceToken",
+      title: "AI 订阅省钱比价榜：ChatGPT/Claude/Gemini 49国官价与卡网底价 - AGITop",
       description: `每日自动更新 ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 在 49 国 App Store 官方低价区、${data.stats.shopsActive}+ 家发卡网底价与 API 中转站每百万 Token 人民币单价。`,
       canonicalPath: "/",
       navActive: "home",
@@ -627,14 +627,14 @@ async function main() {
       jsonLd: {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        name: "PriceToken 每日开源比价榜",
+        name: "AGITop 每日开源比价榜",
         url: `${PAGES_ORIGIN}/`,
         sameAs: [`${SITE_ORIGIN}/`, REPO_URL],
       },
       bodyHtml: `
         <section class="hero">
           <h1>AI 订阅省钱比价：49 国官区低价、卡网底价与 API 中转站（每日更新）</h1>
-          <p>自动同步独立中立比价平台 <a href="${SITE_ORIGIN}/" target="_blank" rel="noopener">PriceToken（www.pricetoken.cc）</a>：覆盖 ${data.stats.shopsActive}+ 家活跃卡网（${data.stats.totalOffers.toLocaleString("en-US")} 条报价）、${data.stats.appleApps} 款应用 49 国 App Store 官方内购价与 ${data.stats.apiSites} 家 API 中转站单价。</p>
+          <p>自动同步独立中立比价平台 <a href="${SITE_ORIGIN}/" target="_blank" rel="noopener">AGITop（www.agitop.cc）</a>：覆盖 ${data.stats.shopsActive}+ 家活跃卡网（${data.stats.totalOffers.toLocaleString("en-US")} 条报价）、${data.stats.appleApps} 款应用 49 国 App Store 官方内购价与 ${data.stats.apiSites} 家 API 中转站单价。</p>
           <div class="cta-row">
             <a class="btn" href="${SITE_ORIGIN}/cards" target="_blank" rel="noopener">前往实时交互卡网比价 →</a>
             <a class="btn alt" href="${SITE_ORIGIN}/regional-prices" target="_blank" rel="noopener">查看 49 国官方低价排行 →</a>
@@ -693,8 +693,8 @@ async function main() {
     writeHtml(
       subpath,
       renderHtmlPage({
-        title: `${brandName} 会员价格对比：成品号/代充底价与官方低价区 - PriceToken`,
-        description: `每日更新 ${brandName} 全系卡网成品号、代充底价、App Store 官方低价区与 API 中转单价，数据同步自 PriceToken（www.pricetoken.cc）。`,
+        title: `${brandName} 会员价格对比：成品号/代充底价与官方低价区 - AGITop`,
+        description: `每日更新 ${brandName} 全系卡网成品号、代充底价、App Store 官方低价区与 API 中转单价，数据同步自 AGITop（www.agitop.cc）。`,
         canonicalPath: subpath,
         navActive: slug,
         now,
@@ -703,7 +703,7 @@ async function main() {
             <h1>${escapeHtml(brandName)} 全系订阅与渠道比价（每日自动更新）</h1>
             <p>${escapeHtml(brandHub?.desc || `${brandName} 成品号、原号代充与官方低价区透明比价。`)}</p>
             <div class="cta-row">
-              <a class="btn" href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener">前往 PriceToken 实时比价页 →</a>
+              <a class="btn" href="${escapeHtml(liveUrl)}" target="_blank" rel="noopener">前往 AGITop 实时比价页 →</a>
               <a class="btn alt" href="${PAGES_ORIGIN}/">返回总榜首页</a>
             </div>
           </section>
@@ -736,7 +736,7 @@ async function main() {
   writeHtml(
     "/app-store/",
     renderHtmlPage({
-      title: "App Store 49 国 AI 官方订阅低价排行榜 - PriceToken",
+      title: "App Store 49 国 AI 官方订阅低价排行榜 - AGITop",
       description:
         "每日对比 ChatGPT Plus、Claude Pro、Google Gemini、SuperGrok 等 12 款主流 AI 应用在 49 国 App Store 官方内购人民币折算价与省幅。",
       canonicalPath: "/app-store/",
@@ -747,7 +747,7 @@ async function main() {
           <h1>App Store 49 国 AI 官方订阅低价排行榜</h1>
           <p>按当日参考汇率自动折算人民币并与美区原价对比，账号 100% 自持更稳妥。</p>
           <div class="cta-row">
-            <a class="btn" href="${SITE_ORIGIN}/regional-prices" target="_blank" rel="noopener">前往 PriceToken 49 国交互榜 →</a>
+            <a class="btn" href="${SITE_ORIGIN}/regional-prices" target="_blank" rel="noopener">前往 AGITop 49 国交互榜 →</a>
           </div>
         </section>
         ${buildHtmlTable(
@@ -763,7 +763,7 @@ async function main() {
   writeHtml(
     "/api-pricing/",
     renderHtmlPage({
-      title: "AI API 中转站比价排行榜：Claude/GPT/Gemini/DeepSeek 单价榜 - PriceToken",
+      title: "AI API 中转站比价排行榜：Claude/GPT/Gemini/DeepSeek 单价榜 - AGITop",
       description:
         "横向对比 Claude Code、Cursor、Codex 常用 API 中转站每百万 Token 人民币输入、输出与 Prompt Cache 缓存单价。",
       canonicalPath: "/api-pricing/",
@@ -774,7 +774,7 @@ async function main() {
           <h1>AI API 中转站比价排行榜（每日自动更新）</h1>
           <p>覆盖 Claude、GPT/Codex、Gemini、DeepSeek、Grok 五大模型系列，透明标注直采人民币单价与可比站点数。</p>
           <div class="cta-row">
-            <a class="btn" href="${SITE_ORIGIN}/api-pricing" target="_blank" rel="noopener">前往 PriceToken 完整 API 中转榜 →</a>
+            <a class="btn" href="${SITE_ORIGIN}/api-pricing" target="_blank" rel="noopener">前往 AGITop 完整 API 中转榜 →</a>
           </div>
         </section>
         ${buildHtmlTable(
