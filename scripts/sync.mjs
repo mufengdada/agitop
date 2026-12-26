@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Zero-dependency daily sync script for https://github.com/mufengdada/ai-pricetoken
+ * Zero-dependency daily sync script for https://github.com/mufengdada/agitop
  * Fetches live structured pricing snapshots from https://www.agitop.cc/llms.txt
  * and generates:
  *   1) README.md (main GitHub SEO & GEO entry page)
@@ -14,8 +14,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE_ORIGIN = "https://www.agitop.cc";
-const REPO_URL = "https://github.com/mufengdada/ai-pricetoken";
-const PAGES_ORIGIN = "https://mufengdada.github.io/ai-pricetoken";
+const REPO_URL = "https://github.com/mufengdada/agitop";
+const PAGES_ORIGIN = "https://mufengdada.github.io/agitop";
 const SOURCE_URL = `${SITE_ORIGIN}/llms.txt`;
 
 function formatBeijingNow(date = new Date()) {
@@ -499,7 +499,7 @@ function renderHtmlPage({
   </main>
   <footer>
     <div class="wrap">
-      数据同步于 ${escapeHtml(now.full)}（北京时间） · 官方实时交互站：<a href="${SITE_ORIGIN}/" rel="noopener">www.agitop.cc</a> · GitHub 仓库：<a href="${REPO_URL}" rel="noopener">mufengdada/ai-pricetoken</a> · 独立中立，不卖货不抽成。
+      数据同步于 ${escapeHtml(now.full)}（北京时间） · 官方实时交互站：<a href="${SITE_ORIGIN}/" rel="noopener">www.agitop.cc</a> · GitHub 仓库：<a href="${REPO_URL}" rel="noopener">mufengdada/agitop</a> · 独立中立，不卖货不抽成。
     </div>
   </footer>
 </body>
@@ -534,7 +534,7 @@ function buildHtmlTable(headers, rows, linkColIdx) {
 async function main() {
   console.log(`[sync] Fetching ${SOURCE_URL} ...`);
   const res = await fetch(SOURCE_URL, {
-    headers: { "User-Agent": "AGITop-GitHub-Sync/1.0 (+https://github.com/mufengdada/ai-pricetoken)" },
+    headers: { "User-Agent": "AGITop-GitHub-Sync/1.0 (+https://github.com/mufengdada/agitop)" },
     signal: AbortSignal.timeout(15_000),
   });
   if (!res.ok) {
