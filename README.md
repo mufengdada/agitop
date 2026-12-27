@@ -1,8 +1,8 @@
 # AI 订阅省钱比价：ChatGPT / Claude / Gemini / Cursor 49 国官方低价区、卡网底价与 API 中转站价格榜（每日自动更新）
 
-> **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[AGITop（www.agitop.cc）](https://www.agitop.cc/)** 的公开采集数据：覆盖 **1644+ 家活跃卡网（109,853 条报价）**、**12 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **21 家 API 中转站（442 个模型）** 每百万 Token 人民币单价。
+> **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[AGITop（www.agitop.cc）](https://www.agitop.cc/)** 的公开采集数据：覆盖 **1674+ 家活跃卡网（129,664 条报价）**、**12 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **21 家 API 中转站（448 个模型）** 每百万 Token 人民币单价。
 
-- **最新同步时间**：2026-12-27 09:33（北京时间，GitHub Actions 每日自动更新）
+- **最新同步时间**：2026-12-27 21:22（北京时间，GitHub Actions 每日自动更新）
 - **实时交互完整版（10 分钟刷新 + 质保/库存筛选）**：[https://www.agitop.cc](https://www.agitop.cc/)
 - **在线静态多页版（GitHub Pages）**：[https://mufengdada.github.io/agitop/](https://mufengdada.github.io/agitop/)
 - **独立中立声明**：AGITop 不卖货、不收款、不抽成，不为任何第三方渠道背书；所有价格均为公开快照，下单前请以商户或官方结算页为准。
@@ -43,27 +43,27 @@
 
 ---
 
-## 二、全网 1644+ 发卡网 AI 订阅热门规格实时底价（成品号 / 代充 / 家庭组）
+## 二、全网 1674+ 发卡网 AI 订阅热门规格实时底价（成品号 / 代充 / 家庭组）
 
 直采主流发卡平台与独立卡网实时报价，已标注市场规格与在售渠道数。点击规格名可进入 [AGITop 卡网比价](https://www.agitop.cc/cards) 按 **质保级别、时长（日/周/月/年）与现货库存** 精细筛选：
 
 | 热门商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时比价明细 |
 | --- | --- | --- | --- | --- |
-| **ChatGPT Plus 成品号** | **¥12.98** | 12646 条 | 967 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-account) |
-| **ChatGPT Plus 代充** | **¥22.00** | 9643 条 | 1140 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-recharge) |
-| **ChatGPT Team / Business** | **¥3.00** | 3670 条 | 485 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-team) |
-| **ChatGPT Codex / API 额度** | **实时底价** | 5473 条 | 586 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-codex) |
-| **Claude Pro 成品号** | **¥54.00** | 1937 条 | 388 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-account) |
-| **Claude Pro 代充** | **¥86.40** | 1137 条 | 383 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-recharge) |
-| **Claude Max 5x / 20x** | **¥168.02** | 2829 条 | 463 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-max) |
-| **Gemini Free 反重力** | **实时底价** | 2152 条 | 462 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-free) |
-| **Gemini Pro 成品号** | **¥25.50** | 3277 条 | 539 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-account) |
-| **Gemini Pro 代充** | **¥48.00** | 3473 条 | 655 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
-| **Gemini Ultra 代充** | **¥465.40** | 3785 条 | 556 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
-| **Gemini 家庭组 / 车位** | **¥15.00** | 338 条 | 149 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-family) |
-| **Cursor Pro / Plus** | **¥8.88** | 425 条 | 170 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/cursor-pro) |
-| **Grok Super / Heavy** | **¥25.00** | 4824 条 | 547 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/grok-super) |
-| **美区 / 海外 Apple ID** | **¥5.90** | 317 条 | 36 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/apple-id) |
+| **ChatGPT Plus 成品号** | **¥12.98** | 13364 条 | 981 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-account) |
+| **ChatGPT Plus 代充** | **¥73.20** | 11257 条 | 1155 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-recharge) |
+| **ChatGPT Team / Business** | **¥10.00** | 4422 条 | 510 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-team) |
+| **ChatGPT Codex / API 额度** | **实时底价** | 6849 条 | 657 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-codex) |
+| **Claude Pro 成品号** | **¥106.64** | 2207 条 | 398 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-account) |
+| **Claude Pro 代充** | **¥86.40** | 1337 条 | 395 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-recharge) |
+| **Claude Max 5x / 20x** | **¥368.00** | 3468 条 | 465 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-max) |
+| **Gemini Free 反重力** | **实时底价** | 2374 条 | 466 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-free) |
+| **Gemini Pro 成品号** | **¥22.40** | 3558 条 | 549 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-account) |
+| **Gemini Pro 代充** | **¥96.00** | 3714 条 | 662 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
+| **Gemini Ultra 代充** | **¥399.00** | 4571 条 | 574 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
+| **Gemini 家庭组 / 车位** | **¥15.00** | 447 条 | 168 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-family) |
+| **Cursor Pro / Plus** | **¥150.00** | 490 条 | 177 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/cursor-pro) |
+| **Grok Super / Heavy** | **¥22.00** | 5430 条 | 555 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/grok-super) |
+| **美区 / 海外 Apple ID** | **¥5.90** | 438 条 | 40 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/apple-id) |
 
 > 查看全部 **41 个标准规格**（含接码、邮箱、Apple ID、各品牌细分档位）：[前往 AGITop 全网商品比价](https://www.agitop.cc/cards) · 各品牌详细拆分见 [ChatGPT](pages/chatgpt.md) / [Claude](pages/claude.md) / [Gemini](pages/gemini.md) / [Cursor](pages/cursor.md) / [Grok](pages/grok.md) / [Kiro](pages/kiro.md)。
 
@@ -77,7 +77,7 @@
 | --- | --- | --- | --- | --- |
 | **Claude API** | 31 个 | 5 家 | **¥0.045** | [模型单价榜 →](https://www.agitop.cc/api-pricing/claude) |
 | **GPT / Codex API** | 39 个 | 5 家 | **¥0.006** | [模型单价榜 →](https://www.agitop.cc/api-pricing/gpt) |
-| **Gemini API** | 30 个 | 4 家 | **¥0.375** | [模型单价榜 →](https://www.agitop.cc/api-pricing/gemini) |
+| **Gemini API** | 29 个 | 4 家 | **¥0.375** | [模型单价榜 →](https://www.agitop.cc/api-pricing/gemini) |
 | **DeepSeek API** | 12 个 | 5 家 | **¥0.08** | [模型单价榜 →](https://www.agitop.cc/api-pricing/deepseek) |
 | **Grok API** | 4 个 | 2 家 | **¥0.4032** | [模型单价榜 →](https://www.agitop.cc/api-pricing/grok) |
 
@@ -92,6 +92,8 @@
 - **[小白看懂 API 中转站：概念、倍率、缓存与选站避坑](https://www.agitop.cc/guides/api-relay-guide)**：挑 API 中转站最怕只看页面上写的「0.2× 低倍率」就被绕进去——真实花费取决于「模型倍率 × 分组倍率 × 充值汇率」，跑 Claude Code、Cursor 这类编程工具更要盯紧 Prompt Cache 缓存单价与通道纯净度。
 - **[ChatGPT Plus怎么买最划算？官充低价区、代充与卡网底价对比](https://www.agitop.cc/guides/chatgpt-plus-guide)**：轻量使用看 ChatGPT Go（印尼区约 ¥27/月），主力自用看 ChatGPT Plus（菲律宾区约 ¥104/月，或正规官充/独享号），高频深度推理再考虑 Pro 或 Team。
 - **[AI卡网防骗避坑清单：识破引流假底价与低质渠道](https://www.agitop.cc/guides/card-shop-safety)**：在卡网买 AI 账号，真正容易亏的不是多花十来块，而是把「短时体验卡 / 仅含资格 / 仅保首登」当成了「独享包月质保号」。下单前按这 4 步过一遍，能避开绝大部分常见坑。
+- **[卡网申请收录指南：店铺链接、自动采集与进度查询](https://www.agitop.cc/guides/card-listing)**：先在浏览器无痕窗口打开店铺，确认不用登录就能看到商品名称、规格和价格。复制首页地址，提交后保存回执编号。整个过程免费，无需提供账号或订单。
+- **[API 中转站申请收录指南：公开价目、分组倍率与监控入口](https://www.agitop.cc/guides/relay-listing)**：站方或用户都可免费推荐中转站。我们先人工核对公开来源和计费口径，确认能稳定读取报价后再接入定期采集。无需开通测试账号，也不会要求发放额度。
 - **[AI比价数据收录机制、自动清洗规范与渠道反馈说明](https://www.agitop.cc/guides/data-and-feedback)**：AGITop 坚持「公开直采、独立中立、自动清洗、社区共治」。这里公开我们如何收录和更新全站报价，以及你发现假低价、失效链接或可疑商家时如何第一时间通知我们处理。
 
 ---

@@ -1,6 +1,6 @@
 # Grok (xAI) 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-27 09:33（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/grok](https://www.agitop.cc/brands/grok) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-27 21:22（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/grok](https://www.agitop.cc/brands/grok) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -12,8 +12,8 @@
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Grok 普通号 / 白号** | **实时底价** | 610 条 | 244 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/grok-normal) |
-| **Grok Super / Heavy** | **¥25.00** | 4824 条 | 547 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/grok-super) |
+| **Grok 普通号 / 白号** | **实时底价** | 676 条 | 249 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/grok-normal) |
+| **Grok Super / Heavy** | **¥22.00** | 5430 条 | 555 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/grok-super) |
 
 ## Grok API 中转站参考单价（每百万 Token 人民币）
 
