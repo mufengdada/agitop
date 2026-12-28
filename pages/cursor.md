@@ -1,14 +1,15 @@
 # Cursor AI IDE 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-27 21:22（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/cursor](https://www.agitop.cc/brands/cursor) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-28 09:44（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/cursor](https://www.agitop.cc/brands/cursor) · 返回 [总榜首页](../README.md)
 
-## Cursor AI IDE 全系卡网标准规格比价（共 3 个规格）
+## Cursor AI IDE 全系卡网标准规格比价（共 4 个规格）
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Cursor 普通号 / 白号** | **实时底价** | 51 条 | 48 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-normal) |
-| **Cursor Pro / Plus** | **¥150.00** | 490 条 | 177 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-pro) |
-| **Cursor Ultra / 额度包** | **¥230.00** | 151 条 | 99 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-ultra) |
+| **Cursor 插件服务** | **实时底价** | 102 条 | 36 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-plugin) |
+| **Cursor 普通号 / 白号** | **实时底价** | 49 条 | 47 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-normal) |
+| **Cursor Pro / Plus** | **¥150.00** | 366 条 | 166 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-pro) |
+| **Cursor Ultra / 额度包** | **¥879.00** | 151 条 | 100 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/cursor-ultra) |
 
 ## Claude API 中转站参考单价（每百万 Token 人民币）
 
