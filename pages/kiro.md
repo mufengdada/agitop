@@ -1,12 +1,12 @@
 # Kiro AI IDE 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-29 10:30（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/kiro](https://www.agitop.cc/brands/kiro) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-29 21:33（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/kiro](https://www.agitop.cc/brands/kiro) · 返回 [总榜首页](../README.md)
 
 ## Kiro AI IDE 全系卡网标准规格比价（共 2 个规格）
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Kiro Pro / 额度号** | **¥70.00** | 721 条 | 171 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/kiro-pro) |
+| **Kiro Pro / 额度号** | **¥70.00** | 738 条 | 172 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/kiro-pro) |
 | **Kiro 部署服务** | **¥50.00** | 1 条 | 1 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/kiro-deployment) |
 
 ## 延伸避坑指南
