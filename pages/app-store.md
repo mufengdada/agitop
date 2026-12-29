@@ -1,23 +1,23 @@
 # App Store 49 国 AI 官方订阅低价排行榜（每日自动更新）
 
-> 最新同步：2026-12-28 21:39（北京时间） · 实时交互版：[https://www.agitop.cc/regional-prices](https://www.agitop.cc/regional-prices) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-29 10:30（北京时间） · 实时交互版：[https://www.agitop.cc/regional-prices](https://www.agitop.cc/regional-prices) · 返回 [总榜首页](../README.md)
 
 汇总 ChatGPT Plus、Claude Pro、Google Gemini、SuperGrok、Perplexity、Suno 等主流 AI 应用在全球 49 个 Apple App Store 国家/地区的官方内购折算最低价：
 
 | AI 应用 | 代表档位 | 当前最低区（原币） | 折合人民币 | 美区原价 | 较美区省幅 | 完整 49 国榜单 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **ChatGPT** | ChatGPT Plus | 菲律宾 (₱ 999.00) | **¥104.28** | $19.99 (¥134) | 省 22% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/chatgpt) |
-| **Claude by Anthropic** | Claude Pro - Monthly | 巴基斯坦 (Rs 4,900.00) | **¥118.87** | $20.00 (¥134) | 省 11% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/claude) |
-| **Google Gemini** | Google AI Pro (5 TB) | 巴西 (R$ 96,90) | **¥114.95** | $19.99 (¥134) | 省 14% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/gemini) |
-| **Grok AI** | SuperGrok | 土耳其 (₺1.299,99) | **¥169.49** | $30.00 (¥201) | 省 16% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/grok) |
-| **Perplexity** | Perplexity Pro | 加拿大 ($25.00) | **¥116.82** | $20.00 (¥134) | 省 13% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/perplexity) |
-| **Poe** | Poe Monthly Subscription - Plus | 加拿大 ($24.99) | **¥116.78** | $19.99 (¥134) | 省 13% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/poe) |
-| **Suno** | Pro Plan | 印度尼西亚 (Rp 169ribu) | **¥61.68** | $10.00 (¥67) | 省 8% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/suno) |
-| **Kling AI（可灵国际版）** | Pro plan (monthly) | 土耳其 (₺1.499,99) | **¥195.57** | $37.00 (¥248) | 省 21% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/kling-ai) |
-| **Luma Dream Machine** | Plus | 土耳其 (₺999,99) | **¥130.38** | $29.99 (¥201) | 省 35% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/luma) |
-| **ElevenLabs** | Creator Monthly | 加拿大 ($29.00) | **¥135.51** | $22.00 (¥148) | 省 8% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/elevenlabs) |
-| **Monica AI** | Monica Pro Monthly | 菲律宾 (₱ 499.00) | **¥52.09** | $9.99 (¥67) | 省 22% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/monica) |
-| **Character.AI** | Character.AI+ | 尼日利亚 (₦ 4,900.00) | **¥23.52** | $9.99 (¥67) | 省 65% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/character-ai) |
+| **ChatGPT** | ChatGPT Plus | 菲律宾 (₱ 999.00) | **¥104.28** | $19.99 (¥133) | 省 22% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/chatgpt) |
+| **Claude by Anthropic** | Claude Pro - Monthly | 巴基斯坦 (Rs 4,900.00) | **¥118.33** | $20.00 (¥133) | 省 11% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/claude) |
+| **Google Gemini** | Google AI Pro (5 TB) | 巴西 (R$ 96,90) | **¥114.67** | $19.99 (¥133) | 省 14% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/gemini) |
+| **Grok AI** | SuperGrok | 土耳其 (₺1.299,99) | **¥168.39** | $30.00 (¥200) | 省 16% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/grok) |
+| **Perplexity** | Perplexity Pro | 菲律宾 (₱ 999.00) | **¥104.28** | $20.00 (¥133) | 省 22% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/perplexity) |
+| **Poe** | Poe Monthly Subscription - Plus | 加拿大 ($24.99) | **¥116.23** | $19.99 (¥133) | 省 13% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/poe) |
+| **Suno** | Pro Plan | 印度尼西亚 (Rp 169ribu) | **¥61.35** | $10.00 (¥67) | 省 8% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/suno) |
+| **Kling AI（可灵国际版）** | Pro plan (monthly) | 土耳其 (₺1.319,99) | **¥170.98** | $37.00 (¥247) | 省 31% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/kling-ai) |
+| **Luma Dream Machine** | Plus | 土耳其 (₺999,99) | **¥129.53** | $29.99 (¥200) | 省 35% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/luma) |
+| **ElevenLabs** | Creator Monthly | 土耳其 (₺999,99) | **¥129.53** | $22.00 (¥147) | 省 12% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/elevenlabs) |
+| **Monica AI** | Monica Pro Monthly | 土耳其 (₺399,99) | **¥51.81** | $9.99 (¥67) | 省 22% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/monica) |
+| **Character.AI** | Character.AI+ | 尼日利亚 (₦ 4,900.00) | **¥23.47** | $9.99 (¥67) | 省 65% | [49 国完整排行 →](https://www.agitop.cc/regional-prices/character-ai) |
 
 ## 外区 App Store 订阅 4 步实操要点
 
