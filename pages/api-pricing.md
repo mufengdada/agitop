@@ -1,6 +1,6 @@
 # AI API 中转站比价排行榜：Claude / GPT / Gemini / DeepSeek / Grok 单价榜（每日更新）
 
-> 最新同步：2026-12-30 09:37（北京时间） · 实时交互总榜：[https://www.agitop.cc/api-pricing](https://www.agitop.cc/api-pricing) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-30 21:29（北京时间） · 实时交互总榜：[https://www.agitop.cc/api-pricing](https://www.agitop.cc/api-pricing) · 返回 [总榜首页](../README.md)
 
 横向对比主流国内直连 AI API 中转站每百万 Token 人民币输入、输出与 Prompt Cache 缓存单价，适配 Claude Code、Cursor、Codex 与 Cline：
 
@@ -8,9 +8,9 @@
 | --- | --- | --- | --- | --- |
 | **Claude API** | 31 个 | 5 家 | **¥0.045** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/claude) |
 | **GPT / Codex API** | 39 个 | 5 家 | **¥0.006** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/gpt) |
-| **Gemini API** | 18 个 | 3 家 | **¥0.4715** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/gemini) |
+| **Gemini API** | 17 个 | 3 家 | **¥0.525** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/gemini) |
 | **DeepSeek API** | 12 个 | 5 家 | **¥0.08** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/deepseek) |
-| **Grok API** | 4 个 | 2 家 | **¥0.4034** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/grok) |
+| **Grok API** | 4 个 | 2 家 | **¥0.2679** | [查看全部模型与站点 →](https://www.agitop.cc/api-pricing/grok) |
 
 ## 开发者挑选 API 中转站 4 条铁律
 
