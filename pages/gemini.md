@@ -1,33 +1,38 @@
 # Google Gemini 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2026-12-29 21:33（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/gemini](https://www.agitop.cc/brands/gemini) · 返回 [总榜首页](../README.md)
+> 最新同步：2026-12-30 09:37（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/gemini](https://www.agitop.cc/brands/gemini) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
 | 应用 | 代表档位 | 当前最低区 | 折合人民币 | 美区原价 | 较美区省幅 | 完整榜单 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Google Gemini** | Google AI Pro (5 TB) | 巴西 (R$ 96,90) | **¥114.67** | $19.99 (¥133) | 省 14% | [查看 49 国完整排行 →](https://www.agitop.cc/regional-prices/gemini) |
+| **Google Gemini** | Google AI Pro (5 TB) | 巴西 (R$ 96,90) | **¥114.67** | $19.99 (¥134) | 省 15% | [查看 49 国完整排行 →](https://www.agitop.cc/regional-prices/gemini) |
 
-## Google Gemini 全系卡网标准规格比价（共 10 个规格）
+## Google Gemini 全系卡网标准规格比价（共 15 个规格）
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Gemini Pro 成品号** | **¥30.00** | 3984 条 | 581 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-account) |
-| **Gemini Pro 代充** | **¥16.20** | 3764 条 | 725 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
-| **Gemini Ultra 成品号** | **实时底价** | 1223 条 | 244 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-account) |
-| **Gemini Ultra 代充** | **¥1520.00** | 4732 条 | 623 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
-| **Gemini Plus** | **¥10.20** | 657 条 | 246 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-plus) |
-| **Gemini Free 反重力** | **¥7.00** | 2231 条 | 455 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-free) |
-| **Gemini 家庭组 / 车位** | **¥18.50** | 479 条 | 170 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-family) |
-| **Gemini 学生认证** | **¥39.15** | 487 条 | 198 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-student) |
-| **Gemini 订阅资格** | **¥29.90** | 29 条 | 17 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-qualification) |
-| **Gemini 辅助服务** | **实时底价** | 196 条 | 107 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-service) |
+| **Gemini Pro 成品号** | **¥30.00** | 4023 条 | 586 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-account) |
+| **Gemini Pro 代充** | **¥97.00** | 3868 条 | 747 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
+| **Gemini Ultra 成品号** | **实时底价** | 949 条 | 212 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-account) |
+| **Gemini Ultra 代充** | **实时底价** | 1324 条 | 289 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
+| **Gemini Plus** | **¥12.24** | 549 条 | 214 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-plus) |
+| **Gemini Free 反重力** | **¥7.00** | 2196 条 | 467 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-free) |
+| **Gemini 家庭组 / 车位** | **¥18.50** | 517 条 | 176 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-family) |
+| **Gemini 学生认证** | **¥39.15** | 495 条 | 205 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-student) |
+| **Gemini 订阅资格** | **¥29.90** | 34 条 | 17 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-qualification) |
+| **Gemini 辅助服务** | **实时底价** | 204 条 | 109 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-service) |
+| **Gemini Ultra 5x 代充** | **¥480.00** | 1919 条 | 491 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-5x-35937549) |
+| **Gemini Ultra 20x 代充** | **¥820.00** | 1673 条 | 419 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-20x-a6d85de3) |
+| **Gemini Ultra 5x 成品号** | **¥358.00** | 200 条 | 98 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-5x-79ff638f) |
+| **Gemini Plus 激活链接** | **¥10.99** | 136 条 | 101 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-plus-1402b897) |
+| **Gemini Ultra 20x 成品号** | **¥717.40** | 110 条 | 63 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/gemini-ultra-20x-da932c37) |
 
 ## Gemini API 中转站参考单价（每百万 Token 人民币）
 
 | 模型系列 | 收录模型 | 直采站点 | 最低输入单价 | 完整单价榜 |
 | --- | --- | --- | --- | --- |
-| **Gemini API** | 18 个 | 2 家 | **¥0.4715** | [查看全部模型单价 →](https://www.agitop.cc/api-pricing/gemini) |
+| **Gemini API** | 18 个 | 3 家 | **¥0.4715** | [查看全部模型单价 →](https://www.agitop.cc/api-pricing/gemini) |
 
 ## 延伸避坑指南
 
