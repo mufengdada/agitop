@@ -1,6 +1,6 @@
 # Claude (Anthropic) 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2027-01-01 09:44（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/claude](https://www.agitop.cc/brands/claude) · 返回 [总榜首页](../README.md)
+> 最新同步：2027-01-01 21:29（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/claude](https://www.agitop.cc/brands/claude) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -12,23 +12,23 @@
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **Claude Pro 成品号** | **实时底价** | 1857 条 | 400 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-pro-account) |
-| **Claude Pro 代充** | **实时底价** | 999 条 | 346 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-pro-recharge) |
-| **Claude Max 成品号** | **实时底价** | 727 条 | 192 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-max-account) |
-| **Claude Max 代充** | **实时底价** | 1836 条 | 397 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-max-recharge) |
-| **Claude Max 其他与多选** | **实时底价** | 379 条 | 114 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-max-options) |
+| **Claude Pro 成品号** | **实时底价** | 1812 条 | 387 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-pro-account) |
+| **Claude Pro 代充** | **实时底价** | 1008 条 | 351 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-pro-recharge) |
+| **Claude Max 成品号** | **实时底价** | 736 条 | 195 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-max-account) |
+| **Claude Max 代充** | **实时底价** | 1829 条 | 401 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-max-recharge) |
+| **Claude Max 其他与多选** | **实时底价** | 378 条 | 114 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-max-options) |
 | **Claude Team 席位** | **实时底价** | 260 条 | 106 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-team) |
-| **Claude API 额度** | **实时底价** | 220 条 | 54 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-api) |
-| **Claude 普通号 / 白号** | **实时底价** | 1524 条 | 352 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-normal) |
+| **Claude API 额度** | **实时底价** | 214 条 | 53 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-api) |
+| **Claude 普通号 / 白号** | **实时底价** | 1517 条 | 349 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-normal) |
 | **Claude 共享拼车** | **实时底价** | 1 条 | 1 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-shared) |
-| **Claude 远程环境** | **实时底价** | 227 条 | 78 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-environment) |
-| **Claude 资格与辅助服务** | **实时底价** | 13 条 | 13 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-kyc) |
+| **Claude 远程环境** | **实时底价** | 226 条 | 80 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-environment) |
+| **Claude 资格与辅助服务** | **实时底价** | 16 条 | 16 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/claude-kyc) |
 
 ## Claude API 中转站参考单价（每百万 Token 人民币）
 
 | 模型系列 | 收录模型 | 直采站点 | 最低输入单价 | 完整单价榜 |
 | --- | --- | --- | --- | --- |
-| **Claude API** | 31 个 | 5 家 | **¥0.045** | [查看全部模型单价 →](https://www.agitop.cc/api-pricing/claude) |
+| **Claude API** | 36 个 | 6 家 | **¥0.045** | [查看全部模型单价 →](https://www.agitop.cc/api-pricing/claude) |
 
 ## 延伸避坑指南
 
