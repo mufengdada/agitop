@@ -1,8 +1,8 @@
 # AI 订阅省钱比价：ChatGPT / Claude / Gemini / Cursor 49 国官方低价区、卡网底价与 API 中转站价格榜（每日自动更新）
 
-> **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[AGITop（www.agitop.cc）](https://www.agitop.cc/)** 的公开采集数据：覆盖 **2153+ 家活跃卡网（107,656 条报价）**、**12 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **21 家 API 中转站（484 个模型）** 每百万 Token 人民币单价。
+> **ChatGPT Plus、Claude Pro/Max、Google Gemini、Cursor Pro、SuperGrok 怎么买最便宜？** 本仓库每日自动同步独立中立比价站 **[AGITop（www.agitop.cc）](https://www.agitop.cc/)** 的公开采集数据：覆盖 **2166+ 家活跃卡网（110,890 条报价）**、**12 款主流 AI 应用 × 49 国 App Store 官方低价区**，以及 **21 家 API 中转站（484 个模型）** 每百万 Token 人民币单价。
 
-- **最新同步时间**：2027-01-01 21:29（北京时间，GitHub Actions 每日自动更新）
+- **最新同步时间**：2027-01-02 09:32（北京时间，GitHub Actions 每日自动更新）
 - **实时交互完整版（10 分钟刷新 + 质保/库存筛选）**：[https://www.agitop.cc](https://www.agitop.cc/)
 - **在线静态多页版（GitHub Pages）**：[https://mufengdada.github.io/agitop/](https://mufengdada.github.io/agitop/)
 - **独立中立声明**：AGITop 不卖货、不收款、不抽成，不为任何第三方渠道背书；所有价格均为公开快照，下单前请以商户或官方结算页为准。
@@ -28,40 +28,40 @@
 
 | AI 应用 | 代表档位 | 当前最低价区（当地原币） | 折合人民币 | 美区原价 | 较美区省幅 | 49 国完整榜 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **ChatGPT** | ChatGPT Plus | 菲律宾 (₱ 999.00) | **¥103.85** | $19.99 (¥133) | 省 22% | [49 国排行 →](https://www.agitop.cc/regional-prices/chatgpt) |
-| **Claude by Anthropic** | Claude Pro - Monthly | 巴基斯坦 (Rs 4,900.00) | **¥118.41** | $20.00 (¥133) | 省 11% | [49 国排行 →](https://www.agitop.cc/regional-prices/claude) |
-| **Google Gemini** | Google AI Pro (5 TB) | 巴西 (R$ 96,90) | **¥113.87** | $19.99 (¥133) | 省 15% | [49 国排行 →](https://www.agitop.cc/regional-prices/gemini) |
-| **Grok AI** | SuperGrok | 土耳其 (₺1.299,99) | **¥168.17** | $30.00 (¥200) | 省 16% | [49 国排行 →](https://www.agitop.cc/regional-prices/grok) |
-| **Perplexity** | Perplexity Pro | 菲律宾 (₱ 999.00) | **¥103.85** | $20.00 (¥133) | 省 22% | [49 国排行 →](https://www.agitop.cc/regional-prices/perplexity) |
+| **ChatGPT** | ChatGPT Plus | 菲律宾 (₱ 999.00) | **¥103.74** | $19.99 (¥133) | 省 22% | [49 国排行 →](https://www.agitop.cc/regional-prices/chatgpt) |
+| **Claude by Anthropic** | Claude Pro - Monthly | 巴基斯坦 (Rs 4,900.00) | **¥118.24** | $20.00 (¥133) | 省 11% | [49 国排行 →](https://www.agitop.cc/regional-prices/claude) |
+| **Google Gemini** | Google AI Pro (5 TB) | 巴西 (R$ 96,90) | **¥112.94** | $19.99 (¥133) | 省 15% | [49 国排行 →](https://www.agitop.cc/regional-prices/gemini) |
+| **Grok AI** | SuperGrok | 土耳其 (₺1.299,99) | **¥167.96** | $30.00 (¥200) | 省 16% | [49 国排行 →](https://www.agitop.cc/regional-prices/grok) |
+| **Perplexity** | Perplexity Pro | 菲律宾 (₱ 999.00) | **¥103.74** | $20.00 (¥133) | 省 22% | [49 国排行 →](https://www.agitop.cc/regional-prices/perplexity) |
 | **Poe** | Poe Monthly Subscription - Plus | 加拿大 ($24.99) | **¥115.69** | $19.99 (¥133) | 省 13% | [49 国排行 →](https://www.agitop.cc/regional-prices/poe) |
-| **Suno** | Pro Plan | 印度尼西亚 (Rp 169ribu) | **¥61.18** | $10.00 (¥67) | 省 8% | [49 国排行 →](https://www.agitop.cc/regional-prices/suno) |
-| **Kling AI（可灵国际版）** | Pro plan (monthly) | 土耳其 (₺1.499,99) | **¥194.05** | $37.00 (¥247) | 省 21% | [49 国排行 →](https://www.agitop.cc/regional-prices/kling-ai) |
-| **Luma Dream Machine** | Plus | 土耳其 (₺999,99) | **¥129.36** | $29.99 (¥200) | 省 35% | [49 国排行 →](https://www.agitop.cc/regional-prices/luma) |
-| **ElevenLabs** | Creator Monthly | 土耳其 (₺999,99) | **¥129.36** | $22.00 (¥147) | 省 12% | [49 国排行 →](https://www.agitop.cc/regional-prices/elevenlabs) |
-| **Monica AI** | Monica Pro Monthly | 土耳其 (₺399,99) | **¥51.75** | $9.99 (¥67) | 省 22% | [49 国排行 →](https://www.agitop.cc/regional-prices/monica) |
-| **Character.AI** | Character.AI+ | 尼日利亚 (₦ 4,900.00) | **¥23.57** | $9.99 (¥67) | 省 65% | [49 国排行 →](https://www.agitop.cc/regional-prices/character-ai) |
+| **Suno** | Pro Plan | 印度尼西亚 (Rp 169ribu) | **¥61.01** | $10.00 (¥67) | 省 9% | [49 国排行 →](https://www.agitop.cc/regional-prices/suno) |
+| **Kling AI（可灵国际版）** | Pro plan (monthly) | 土耳其 (₺1.499,99) | **¥193.80** | $37.00 (¥247) | 省 21% | [49 国排行 →](https://www.agitop.cc/regional-prices/kling-ai) |
+| **Luma Dream Machine** | Plus | 土耳其 (₺999,99) | **¥129.20** | $29.99 (¥200) | 省 35% | [49 国排行 →](https://www.agitop.cc/regional-prices/luma) |
+| **ElevenLabs** | Creator Monthly | 土耳其 (₺999,99) | **¥129.20** | $22.00 (¥147) | 省 12% | [49 国排行 →](https://www.agitop.cc/regional-prices/elevenlabs) |
+| **Monica AI** | Monica Pro Monthly | 土耳其 (₺399,99) | **¥51.68** | $9.99 (¥67) | 省 22% | [49 国排行 →](https://www.agitop.cc/regional-prices/monica) |
+| **Character.AI** | Character.AI+ | 尼日利亚 (₦ 4,900.00) | **¥23.55** | $9.99 (¥67) | 省 65% | [49 国排行 →](https://www.agitop.cc/regional-prices/character-ai) |
 
 ---
 
-## 二、全网 2153+ 发卡网 AI 订阅热门规格实时底价（成品号 / 代充 / 家庭组）
+## 二、全网 2166+ 发卡网 AI 订阅热门规格实时底价（成品号 / 代充 / 家庭组）
 
 直采主流发卡平台与独立卡网实时报价，已标注市场规格与在售渠道数。点击规格名可进入 [AGITop 卡网比价](https://www.agitop.cc/cards) 按 **质保级别、时长（日/周/月/年）与现货库存** 精细筛选：
 
 | 热门商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时比价明细 |
 | --- | --- | --- | --- | --- |
-| **ChatGPT Plus 成品号** | **实时底价** | 9247 条 | 967 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-account) |
-| **ChatGPT Plus 代充** | **实时底价** | 14297 条 | 1576 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-recharge) |
-| **ChatGPT Team / Business** | **实时底价** | 3331 条 | 511 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-team) |
-| **Codex 官方额度** | **实时底价** | 5443 条 | 508 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-codex) |
-| **Claude Pro 成品号** | **实时底价** | 1812 条 | 387 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-account) |
-| **Claude Pro 代充** | **实时底价** | 1008 条 | 351 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-recharge) |
-| **Gemini Free 反重力** | **实时底价** | 1333 条 | 368 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-free) |
-| **Gemini Pro 成品号** | **实时底价** | 1736 条 | 408 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-account) |
-| **Gemini Pro 代充** | **实时底价** | 3612 条 | 739 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
-| **Gemini Ultra 代充** | **实时底价** | 5006 条 | 670 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
-| **Gemini 家庭组与共享拼车** | **实时底价** | 504 条 | 161 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-family) |
-| **Cursor Pro / Plus** | **实时底价** | 115 条 | 56 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/cursor-pro) |
-| **Grok 订阅与开通** | **实时底价** | 4926 条 | 582 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/grok-super) |
+| **ChatGPT Plus 成品号** | **实时底价** | 9615 条 | 1012 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-account) |
+| **ChatGPT Plus 代充** | **实时底价** | 14542 条 | 1598 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-plus-recharge) |
+| **ChatGPT Team / Business** | **实时底价** | 3573 条 | 542 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-team) |
+| **Codex 官方额度** | **实时底价** | 5565 条 | 523 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/chatgpt-codex) |
+| **Claude Pro 成品号** | **实时底价** | 1851 条 | 385 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-account) |
+| **Claude Pro 代充** | **实时底价** | 1087 条 | 380 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/claude-pro-recharge) |
+| **Gemini Free 反重力** | **实时底价** | 1338 条 | 359 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-free) |
+| **Gemini Pro 成品号** | **实时底价** | 1807 条 | 421 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-account) |
+| **Gemini Pro 代充** | **实时底价** | 3634 条 | 760 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-pro-recharge) |
+| **Gemini Ultra 代充** | **实时底价** | 5249 条 | 691 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-ultra-recharge) |
+| **Gemini 家庭组与共享拼车** | **实时底价** | 521 条 | 167 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/gemini-family) |
+| **Cursor Pro / Plus** | **实时底价** | 115 条 | 57 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/cursor-pro) |
+| **Grok 订阅与开通** | **实时底价** | 5116 条 | 599 家 | [看全部渠道报价 →](https://www.agitop.cc/cards/grok-super) |
 
 > 查看全部 **57 个标准规格**（含接码、邮箱、Apple ID、各品牌细分档位）：[前往 AGITop 全网商品比价](https://www.agitop.cc/cards) · 各品牌详细拆分见 [ChatGPT](pages/chatgpt.md) / [Claude](pages/claude.md) / [Gemini](pages/gemini.md) / [Cursor](pages/cursor.md) / [Grok](pages/grok.md) / [Kiro](pages/kiro.md)。
 
